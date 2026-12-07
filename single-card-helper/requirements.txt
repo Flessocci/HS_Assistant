@@ -1,0 +1,24 @@
+# 单卡牌识别助手 —— 运行与打包依赖
+# 环境建议：Windows 10/11 64 位 + Python 3.11 或 3.12（安装时勾选 Add Python to PATH）
+#
+# OCR 引擎：RapidOCR（ONNX Runtime 推理，模型随包内置，完全离线、体积小、打包成功率高）
+# 与费林助手使用同一套识别引擎；rapidocr 锁定版本，确保模型目录结构一致
+rapidocr==3.10.0
+onnxruntime
+
+# 图像与数值
+opencv-python
+numpy
+Pillow
+
+# 屏幕截图、全局热键、鼠标键盘监听、剪贴板
+pyautogui
+pynput
+keyboard
+pyperclip
+
+# 网络下载（带 keep-alive 的连接复用，连续查卡更快；缺失时自动回退内置 urllib）
+requests
+
+# 打包工具
+pyinstaller

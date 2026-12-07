@@ -1,0 +1,615 @@
+{
+  "generated_at": "2026-12-04",
+  "schema_version": 3,
+  "date_basis": "Asia/Shanghai（北京时间 / 国服），精确到日",
+  "fallback_offset_days": 1,
+  "note": "迷你系列/职业系列的日期取官方上线日；卡判定时 isMiniSet=true 的卡用所属 set 的 mini.date，未登记 mini 的 set 才回退到 date + fallback_offset_days。",
+  "sets": {
+    "VANILLA": {
+      "name": "怀旧",
+      "date": "2014-03-11",
+      "reprint": false,
+      "icon": "VANILLA.png",
+      "mini": null
+    },
+    "EXPERT1": {
+      "name": "怀旧",
+      "date": "2014-03-11",
+      "reprint": false,
+      "icon": "EXPERT1.png",
+      "mini": null
+    },
+    "NAXX": {
+      "name": "纳克萨玛斯的诅咒",
+      "date": "2014-07-22",
+      "reprint": false,
+      "icon": "NAXX.png",
+      "mini": null
+    },
+    "GVG": {
+      "name": "地精大战侏儒",
+      "date": "2014-12-08",
+      "reprint": false,
+      "icon": "GVG.png",
+      "mini": null
+    },
+    "BRM": {
+      "name": "黑石山的火焰",
+      "date": "2015-04-02",
+      "reprint": false,
+      "icon": "BRM.png",
+      "mini": null
+    },
+    "TGT": {
+      "name": "冠军的试炼",
+      "date": "2015-08-24",
+      "reprint": false,
+      "icon": "TGT.png",
+      "mini": null
+    },
+    "LOE": {
+      "name": "探险者协会",
+      "date": "2015-11-12",
+      "reprint": false,
+      "icon": "LOE.png",
+      "mini": null
+    },
+    "OG": {
+      "name": "上古之神的低语",
+      "date": "2016-04-26",
+      "reprint": false,
+      "icon": "OG.png",
+      "mini": null
+    },
+    "KARA": {
+      "name": "卡拉赞之夜",
+      "date": "2016-08-11",
+      "reprint": false,
+      "icon": "KARA.png",
+      "mini": null
+    },
+    "GANGS": {
+      "name": "龙争虎斗加基森",
+      "date": "2016-12-01",
+      "reprint": false,
+      "icon": "GANGS.png",
+      "mini": null
+    },
+    "UNGORO": {
+      "name": "勇闯安戈洛",
+      "date": "2017-04-06",
+      "reprint": false,
+      "icon": "UNGORO.png",
+      "mini": null
+    },
+    "ICECROWN": {
+      "name": "冰封王座的骑士",
+      "date": "2017-08-10",
+      "reprint": false,
+      "icon": "ICECROWN.png",
+      "mini": null
+    },
+    "LOOTAPALOOZA": {
+      "name": "狗头人与地下世界",
+      "date": "2017-12-07",
+      "reprint": false,
+      "icon": "LOOTAPALOOZA.png",
+      "mini": null
+    },
+    "GILNEAS": {
+      "name": "女巫森林",
+      "date": "2018-04-12",
+      "reprint": false,
+      "icon": "GILNEAS.png",
+      "mini": null
+    },
+    "BOOMSDAY": {
+      "name": "砰砰计划",
+      "date": "2018-08-07",
+      "reprint": false,
+      "icon": "BOOMSDAY.png",
+      "mini": null
+    },
+    "TROLL": {
+      "name": "拉斯塔哈的大乱斗",
+      "date": "2018-12-04",
+      "reprint": false,
+      "icon": "TROLL.png",
+      "mini": null
+    },
+    "DALARAN": {
+      "name": "暗影崛起",
+      "date": "2019-04-09",
+      "reprint": false,
+      "icon": "DALARAN.png",
+      "mini": null
+    },
+    "ULDUM": {
+      "name": "奥丹姆奇兵",
+      "date": "2019-08-06",
+      "reprint": false,
+      "icon": "ULDUM.png",
+      "mini": null
+    },
+    "DRAGONS": {
+      "name": "巨龙降临",
+      "date": "2019-12-10",
+      "reprint": false,
+      "icon": "DRAGONS.png",
+      "mini": null
+    },
+    "YEAR_OF_THE_DRAGON": {
+      "name": "迦拉克隆的觉醒",
+      "date": "2020-01-22",
+      "reprint": false,
+      "icon": "YEAR_OF_THE_DRAGON.png",
+      "mini": null
+    },
+    "DEMON_HUNTER_INITIATE": {
+      "name": "恶魔猎手新兵",
+      "date": "2020-04-02",
+      "reprint": false,
+      "icon": "DEMON_HUNTER_INITIATE.png",
+      "mini": null
+    },
+    "BLACK_TEMPLE": {
+      "name": "外域的灰烬",
+      "date": "2020-04-07",
+      "reprint": false,
+      "icon": "BLACK_TEMPLE.png",
+      "mini": null
+    },
+    "SCHOLOMANCE": {
+      "name": "通灵学园",
+      "date": "2020-08-06",
+      "reprint": false,
+      "icon": "SCHOLOMANCE.png",
+      "mini": null
+    },
+    "DARKMOON_FAIRE": {
+      "name": "疯狂的暗月马戏团",
+      "date": "2020-11-17",
+      "reprint": false,
+      "icon": "DARKMOON_FAIRE.png",
+      "mini": {
+        "name": "暗月竞速赛",
+        "date": "2021-01-22",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "THE_BARRENS": {
+      "name": "贫瘠之地的锤炼",
+      "date": "2021-03-30",
+      "reprint": false,
+      "icon": "THE_BARRENS.png",
+      "mini": {
+        "name": "哀嚎洞穴",
+        "date": "2021-06-04",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "CORE": {
+      "name": "核心",
+      "date": "2021-03-30",
+      "reprint": true,
+      "icon": null,
+      "mini": null
+    },
+    "STORMWIND": {
+      "name": "暴风城下的集结",
+      "date": "2021-08-03",
+      "reprint": false,
+      "icon": "STORMWIND.png",
+      "mini": {
+        "name": "死亡矿井",
+        "date": "2021-11-03",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "ALTERAC_VALLEY": {
+      "name": "奥特兰克的决裂",
+      "date": "2021-12-07",
+      "reprint": false,
+      "icon": "ALTERAC_VALLEY.png",
+      "mini": {
+        "name": "奥妮克希亚的巢穴",
+        "date": "2022-02-16",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "THE_SUNKEN_CITY": {
+      "name": "探寻沉没之城",
+      "date": "2022-04-12",
+      "reprint": false,
+      "icon": "THE_SUNKEN_CITY.png",
+      "mini": {
+        "name": "潮汐王座",
+        "date": "2022-06-02",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "REVENDRETH": {
+      "name": "纳斯利亚堡的悬案",
+      "date": "2022-08-02",
+      "reprint": false,
+      "icon": "REVENDRETH.png",
+      "mini": {
+        "name": "混乱噬渊",
+        "date": "2022-09-28",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "RETURN_OF_THE_LICH_KING": {
+      "name": "巫妖王的进军",
+      "date": "2022-12-06",
+      "reprint": false,
+      "icon": "RETURN_OF_THE_LICH_KING.png",
+      "mini": {
+        "name": "重返纳克萨玛斯",
+        "date": "2023-02-15",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "PATH_OF_ARTHAS": {
+      "name": "阿尔萨斯之路",
+      "date": "2022-12-07",
+      "reprint": false,
+      "icon": "PATH_OF_ARTHAS.png",
+      "mini": null
+    },
+    "BATTLE_OF_THE_BANDS": {
+      "name": "传奇音乐节",
+      "date": "2023-04-11",
+      "reprint": false,
+      "icon": "BATTLE_OF_THE_BANDS.png",
+      "mini": {
+        "name": "音乐之劫",
+        "date": "2023-06-01",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "TITANS": {
+      "name": "泰坦诸神",
+      "date": "2023-08-01",
+      "reprint": false,
+      "icon": "TITANS.png",
+      "mini": {
+        "name": "奥杜尔的陷落",
+        "date": "2023-09-20",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "WONDERS": {
+      "name": "时光之穴",
+      "date": "2023-09-01",
+      "reprint": true,
+      "icon": "WONDERS.png",
+      "mini": null
+    },
+    "WILD_WEST": {
+      "name": "决战荒芜之地",
+      "date": "2023-11-14",
+      "reprint": false,
+      "icon": "WILD_WEST.png",
+      "mini": {
+        "name": "深入深岩之洲",
+        "date": "2024-01-19",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "WHIZBANGS_WORKSHOP": {
+      "name": "威兹班的工坊",
+      "date": "2024-03-19",
+      "reprint": false,
+      "icon": "WHIZBANGS_WORKSHOP.png",
+      "mini": {
+        "name": "砰砰博士的疯狂发明",
+        "date": "2024-05-15",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "ISLAND_VACATION": {
+      "name": "胜地历险记",
+      "date": "2024-07-23",
+      "reprint": false,
+      "icon": "ISLAND_VACATION.png",
+      "mini": {
+        "name": "行旅旅行社",
+        "date": "2024-09-11",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "SPACE": {
+      "name": "深暗领域",
+      "date": "2024-11-05",
+      "reprint": false,
+      "icon": "SPACE.png",
+      "mini": {
+        "name": "星际英雄传",
+        "date": "2025-01-22",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": "mini_icon/SC_emblem.png",
+        "top_layer_params": {
+          "watermark_top_ratio": 0.31
+        },
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "EMERALD_DREAM": {
+      "name": "漫游翡翠梦境",
+      "date": "2025-03-25",
+      "reprint": false,
+      "icon": "EMERALD_DREAM.png",
+      "mini": {
+        "name": "世界之树的余烬",
+        "date": "2025-05-14",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "THE_LOST_CITY": {
+      "name": "安戈洛龟途",
+      "date": "2025-07-08",
+      "reprint": false,
+      "icon": "THE_LOST_CITY.png",
+      "mini": {
+        "name": "重生之日",
+        "date": "2025-09-03",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "TIME_TRAVEL": {
+      "name": "穿越时间流",
+      "date": "2025-11-04",
+      "reprint": false,
+      "icon": "TIME_TRAVEL.png",
+      "mini": {
+        "name": "永恒回响",
+        "date": "2026-01-14",
+        "kind": "mini",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "CATACLYSM": {
+      "name": "大地的裂变",
+      "date": "2026-03-18",
+      "reprint": false,
+      "icon": "CATACLYSM.png",
+      "mini": {
+        "name": "治愈艾泽拉斯职业系列",
+        "date": "2026-05-06",
+        "kind": "job",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "ESCAPEFROM_VIOLET_HOLD": {
+      "name": "逃离紫罗兰监狱",
+      "date": "2026-07-08",
+      "reprint": false,
+      "icon": "ESCAPEFROM_VIOLET_HOLD.png",
+      "mini": {
+        "name": "艾泽拉斯头号通缉职业系列",
+        "date": "2026-08-26",
+        "kind": "job",
+        "icon": null,
+        "top_layer": null,
+        "top_layer_params": null,
+        "icon_layers": [
+          "dark_backdrop",
+          "frame",
+          "main_watermark"
+        ]
+      }
+    },
+    "BE": {
+      "name": "黑暗帝国的统治",
+      "date": "2026-10-21",
+      "reprint": false,
+      "icon": "BE.png",
+      "mini": null
+    },
+    "EVENT": {
+      "name": "活动",
+      "date": null,
+      "reprint": true,
+      "icon": "EVENT.png",
+      "mini": null
+    },
+    "LEGACY": {
+      "name": "怀旧",
+      "date": "2014-03-11",
+      "reprint": true,
+      "icon": "LEGACY.png",
+      "mini": null
+    }
+  },
+  "excluded": {
+    "HERO_SKINS": "英雄皮肤（非卡牌，不参与判定）",
+    "CORE_HIDDEN": "核心系列隐藏卡（非正式核心版，不参与判定）"
+  },
+  "mini_icon_scheme": {
+    "enabled": true,
+    "mode": "runtime_layered",
+    "reason": "不做手绘外框的离线合成成品：合成易带出多余半透明色块，改为运行时按层叠加，各层均用原始干净素材。",
+    "z_order_bottom_to_top": [
+      "dark_backdrop",
+      "frame",
+      "main_watermark"
+    ],
+    "layers": [
+      {
+        "order": 1,
+        "z": 0,
+        "role": "dark_backdrop",
+        "desc": "深色底图，最底层；纯色圆角底板，程序直接生成，无需手绘素材",
+        "asset": "mini_icon/backdrop_layer.png（程序生成）",
+        "color_rgb": [
+          18,
+          19,
+          24
+        ],
+        "ready": true
+      },
+      {
+        "order": 2,
+        "z": 1,
+        "role": "frame",
+        "desc": "卡包外框线框，中间层；用户提供的修复版素材，512px 透明底纯黄线，已剔除 6 个手绘残留碎屑（最大 22 像素）",
+        "asset": "mini_icon/frame_layer.png",
+        "ready": true
+      },
+      {
+        "order": 3,
+        "z": 2,
+        "role": "main_watermark",
+        "desc": "所属主版本的官方水印图标，最上层，盖在线框之上；个别迷你包（如星际英雄传）上层为独立图案，由该 mini 条目的 top_layer 指定，未指定时用 icons_by_set/<SET>.png；该图案的位置可由 top_layer_params 单独覆盖，未指定时用下方 placement_params",
+        "asset": "icons_by_set/<SET>.png（或 mini.top_layer 指定的素材）",
+        "ready": true
+      }
+    ],
+    "placement": {
+      "backdrop": "铺满整个图标方块，圆角与面板其它图标一致，色值 (18,19,24)，与全版本水印图集一致",
+      "frame": "贴左，高约占 95%",
+      "watermark": "位于框内偏右上，宽约 72%，右缘略微出框并盖在线框之上"
+    },
+    "placement_params": {
+      "backdrop_radius_ratio": 0.22,
+      "frame_left_ratio": 0.02,
+      "frame_height_ratio": 0.95,
+      "frame_top_shift_ratio": -0.02,
+      "watermark_left_ratio": 0.27,
+      "watermark_top_ratio": 0.06,
+      "watermark_width_ratio": 0.72
+    }
+  }
+}

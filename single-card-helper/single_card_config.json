@@ -1,0 +1,8 @@
+{
+  "det_limit_side_len": 128,
+  "region_follow_mouse": true,
+  "region_width_ratio": 0.185,
+  "region_height_ratio": 0.09,
+  "region_offset_x": 20,
+  "region_offset_y": -240
+}

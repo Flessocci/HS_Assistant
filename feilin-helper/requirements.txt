@@ -1,0 +1,21 @@
+# 费林助手 —— 运行与打包依赖
+# 环境建议：Windows 10/11 64 位 + Python 3.11 或 3.12（安装时勾选 Add Python to PATH）
+#
+# OCR 引擎：RapidOCR（ONNX Runtime 推理，模型随包内置，完全离线、体积小、打包成功率高）
+# 说明：rapidocr 已锁定版本，确保模型目录结构一致，避免换版本后模型路径变化导致打包后识别失败
+rapidocr==3.10.0
+onnxruntime
+
+# 图像与数值
+opencv-python
+numpy
+Pillow
+
+# 屏幕截图、全局热键、鼠标键盘监听、剪贴板
+pyautogui
+pynput
+keyboard
+pyperclip
+
+# 打包工具
+pyinstaller
