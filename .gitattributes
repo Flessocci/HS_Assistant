@@ -1,14 +1,37 @@
-# Set the default behavior, in case people don't have core.autocrlf set.
-* text=auto
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
 
-# Explicitly declare text files you want to always be normalized and converted
-# to native line endings on checkout.
-*.c text
-*.h text
+# ===== PyInstaller / 打包产物 =====
+build/
+dist/
+*.spec.bak
+*.manifest
 
-# Declare files that will always have CRLF line endings on checkout.
-*.sln text eol=crlf
+# ===== 运行时产物 =====
+logs/
+card_images/
+*.log
 
-# Denote all files that are truly binary and should not be modified.
-*.png binary
-*.jpg binary
+# ===== 识别模型（体积大，走 Release 附件分发）=====
+# 目录保留，模型文件不上传
+models/*.onnx
+!models/.gitkeep
+
+# ===== 本地配置（各机器识别区参数不同，可选择性忽略）=====
+# single_card_config.json
+# feilin_config.json
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,4 +1,4 @@
-# 炉石卡牌识别小工具集
+# 炉石助手小工具集
 
 > 两款轻量的《炉石传说》卡牌识别工具，全部离线运行，各对应一个十周年隐藏谜题：一款判断**两张卡哪个先发行**，一款**由卡名认出是哪个随从并弹出完整卡面**。
 
@@ -32,7 +32,7 @@
 ## 仓库结构
 
 ```
-feilin-card-helper/
+HS_Assistant/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
@@ -161,8 +161,8 @@ python single_card_helper.py
 ### 安装（从源码运行）
 
 ```bash
-git clone https://github.com/<你的用户名>/<仓库名>.git
-cd <仓库名>
+git clone https://github.com/Flessocci/HS_Assistant.git
+cd HS_Assistant
 pip install -r requirements.txt
 ```
 
